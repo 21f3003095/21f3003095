@@ -1,7 +1,7 @@
 ## 👋 Hi, I'm Rishav Sagar
 
 ### 💫 About Me
-🧑‍🎓 Data Science student at **IIT Madras**  
+🧑‍🎓 Data Science Professional from **IIT Madras**  
 💻 Interested in **Data Engineering, Data Analytics, and Machine Learning**  
 📊 Passionate about building **data pipelines, analytics systems, and data-driven solutions**
 
